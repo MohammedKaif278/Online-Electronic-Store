@@ -1,0 +1,193 @@
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="Product.css"> 
+</head>
+<body>
+	<div class="container">
+		<div class="ProductBox">
+			<h1>Launch Product</h1>
+				<form action="aps" method="post">
+				
+					<div class="input-group">
+					<label>Product Code : </label>
+					<input type="text" name="pcode">
+					</div>
+					
+					<div class="input-group">
+					<label>Product Name : </label>
+					<input type="text" name="pname">
+					</div>
+				
+				<div class="input-group">
+					<label>Product Company : </label>
+					<input type="text" name="pcompany">
+				</div>
+				
+				<div class="input-group">
+					<label>Product Price : </label>
+					<input type="text" name="pprice">
+				</div>
+				
+				<div class="input-group">
+					<label>Product Quantity : </label>
+					<input type="text" name="pqty">
+				</div>
+				
+				<button type="submit" value="AddProduct" class="btn">Add Product</button>
+				</form>
+		</div>
+	</div>
+</body>
+</html>
+ -->
+ 
+ 
+ <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Launch Product</title>
+
+<style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        width: 400px;
+        padding: 35px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(15px);
+        border-radius: 18px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+        text-align: center;
+        color: white;
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .title {
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 25px;
+        letter-spacing: 1px;
+    }
+
+    .input-group {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 12px 10px;
+        font-size: 15px;
+        border: none;
+        outline: none;
+        border-bottom: 2px solid rgba(255,255,255,0.4);
+        background: transparent;
+        color: white;
+        transition: 0.3s;
+    }
+
+    .input-group input:focus {
+        border-bottom: 2px solid #fff;
+    }
+
+    .input-group label {
+        position: absolute;
+        top: 12px;
+        left: 10px;
+        color: rgba(255,255,255,0.7);
+        transition: 0.3s;
+        pointer-events: none;
+    }
+
+    .input-group input:focus + label,
+    .input-group input:not(:placeholder-shown) + label {
+        top: -8px;
+        font-size: 12px;
+        color: #fff;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        background: #ffffff;
+        color: #2575fc;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 10px;
+    }
+
+    .btn:hover {
+        background: #dfe8ff;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(25px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+</style>
+
+</head>
+<body>
+
+    <div class="card">
+        <div class="title">Launch Product</div>
+
+        <form action="aps" method="post">
+
+            <div class="input-group">
+                <input type="text" name="pcode" placeholder=" " required>
+                <label>Product Code</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="pname" placeholder=" " required>
+                <label>Product Name</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="pcompany" placeholder=" " required>
+                <label>Product Company</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="pprice" placeholder=" " required>
+                <label>Product Price</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="pqty" placeholder=" " required>
+                <label>Product Quantity</label>
+            </div>
+
+            <button type="submit" class="btn">Add Product</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
+ 

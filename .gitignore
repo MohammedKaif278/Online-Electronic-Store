@@ -1,0 +1,65 @@
+###################################
+# Eclipse / STS Specific Files
+###################################
+.settings/
+.project
+.classpath
+
+###################################
+# Java / Maven / Gradle
+###################################
+*.class
+*.war
+*.jar
+*.ear
+*.log
+
+# If using Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# If using Gradle
+.gradle/
+build/
+
+###################################
+# Tomcat / Server Files
+###################################
+/Servers/
+/.metadata/
+.factorypath
+
+###################################
+# OS Generated Files
+###################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+###################################
+# IDE Folders
+###################################
+/bin/
+/tmp/
+/out/
+
+###################################
+# Oracle JDBC Driver (large binary)
+###################################
+WebContent/WEB-INF/lib/ojdbc*.jar
+
+###################################
+# Logs & Cache
+###################################
+logs/
+*.tmp
+*.cache
+*.swp
+
+###################################
+# Sensitive Files
+###################################
+*.env
+*.key
+*.pem
+*.db

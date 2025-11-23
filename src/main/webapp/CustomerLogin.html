@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Customer Login</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .LoginBox {
+        width: 380px;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 40px 35px;
+        border-radius: 18px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        text-align: center;
+        color: white;
+    }
+
+    .LoginBox h1 {
+        margin-bottom: 25px;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .input-group {
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    .input-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #e6e6e6;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        font-size: 15px;
+        background: rgba(255, 255, 255, 0.85);
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: none;
+        background: #ffffff;
+        color: #333;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover {
+        background: #333;
+        color: white;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .newuser {
+        margin-top: 15px;
+        display: inline-block;
+        color: #fff;
+        font-size: 16px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .newuser:hover {
+        text-decoration: underline;
+        color: #f0f0f0;
+    }
+
+</style>
+
+</head>
+<body>
+
+    <div class="container">
+        <div class="LoginBox">
+            <h1>Customer Login</h1>
+
+            <form action="clog" method="post">
+                <div class="input-group">
+                    <label>Customer Name:</label>
+                    <input type="text" name="cuname" placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label>Password:</label>
+                    <input type="password" name="cpword" placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+
+                <a href="CustomerRegister.html" class="newuser">New User? Register Here</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

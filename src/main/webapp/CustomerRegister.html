@@ -1,0 +1,131 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Customer Registration</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: #eef1f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .RegisterBox {
+        width: 380px;
+        background: #ffffff;
+        padding: 25px 30px;
+        border-radius: 10px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    }
+
+    .RegisterBox h1 {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .input-group {
+        margin-bottom: 12px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+        color: #444;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 4px;
+        font-size: 14px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        outline: none;
+    }
+
+    .input-group input:focus {
+        border-color: #4a90e2;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 10px;
+        background: #4a90e2;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 15px;
+        cursor: pointer;
+        margin-top: 8px;
+        transition: 0.2s ease;
+    }
+
+    .btn:hover {
+        background: #3577c8;
+    }
+</style>
+
+</head>
+<body>
+
+    <div class="RegisterBox">
+        <h1>Customer Registration</h1>
+
+        <form action="creg" method="post">
+
+            <div class="input-group">
+                <label>Customer Username:</label>
+                <input type="text" name="cuname">
+            </div>
+
+            <div class="input-group">
+                <label>Password:</label>
+                <input type="password" name="cpword">
+            </div>
+
+            <div class="input-group">
+                <label>First Name:</label>
+                <input type="text" name="cfname">
+            </div>
+
+            <div class="input-group">
+                <label>Last Name:</label>
+                <input type="text" name="clname">
+            </div>
+
+            <div class="input-group">
+                <label>Address:</label>
+                <input type="text" name="caddr">
+            </div>
+
+            <div class="input-group">
+                <label>Email:</label>
+                <input type="email" name="cmid">
+            </div>
+
+            <div class="input-group">
+                <label>Phone:</label>
+                <input type="number" name="cphno">
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Options</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .wrapper {
+        text-align: center;
+        color: white;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.12);
+        padding: 40px 60px;
+        border-radius: 18px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    h1 {
+        margin-bottom: 30px;
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    .btn-box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 200px;
+        height: 65px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 600;
+        transition: 0.3s ease;
+        background: white;
+        color: #333;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    a:hover {
+        background: #333;
+        color: white;
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    @media (max-width: 600px) {
+        .btn-box {
+            flex-direction: column;
+        }
+        a {
+            width: 220px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>Welcome to Online Store</h1>
+
+        <div class="btn-box">
+            <a href="AdminLogin.html">Admin Login</a>
+            <a href="CustomerLogin.html">Customer Login</a>
+        </div>
+    </div>
+
+</body>
+</html>
